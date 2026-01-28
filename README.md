@@ -1,12 +1,16 @@
 This Calculator is very simple to use.
 
-First you must select between 1, 2, or 3.
+First you must select between 1, 2, 3, 4, or 0.
 
 1 for addition
 
 2 for subtraction
 
-3 for exiting the program
+3 for multiplication
+
+4 for division
+
+0 for exiting the program
 
 
 
